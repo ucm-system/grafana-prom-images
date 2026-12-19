@@ -1,4 +1,4 @@
-# docker-images
+# grafana-prom-images
 
 Offline Docker image archives for Grafana and Prometheus, published as GitHub Releases with both `linux/amd64` and `linux/arm64` tarballs per release.
 
